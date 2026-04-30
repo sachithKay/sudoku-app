@@ -44,16 +44,24 @@ mvn test
 ```
 
 ### Run the game
+You can run the game either through Maven or directly using the generated JAR:
+
+**Using Maven:**
 ```bash
 mvn exec:java -Dexec.mainClass="com.sudoku.app.App"
+```
+
+**Using the JAR:**
+```bash
+java -jar target/sudoku-game-1.0.jar
 ```
 
 ## How to Play
 When the game starts, you will see a 9x9 grid. Rows are labeled **A-I** and columns are labeled **1-9**.
 
 ### Commands:
-- **Place a number**: `[Coordinate] [Value]` (e.g., `A3 4`).
-- **Clear a cell**: `[Coordinate] clear`.
+- **Place a number**: `[Coordinate] [Value]` (example: `A3 4`).
+- **Clear a cell**: `[Coordinate] clear` (example: `A2 clear`).
 - **Hint**: `hint` - reveals a correct value for an empty cell.
 - **Check Validity**: `check` - audits the current grid for rule violations.
 - **Quit**: `quit` - exits the game.
